@@ -1,0 +1,84 @@
+.settings-container {
+  padding: 20px;
+  background: #f1f5f9;
+  min-height: 93vh;
+}
+
+.settings-tabs {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.settings-tabs button {
+  padding: 10px 18px;
+  border: none;
+  background: #e2e8f0;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.settings-tabs button.active {
+  background: #2563eb;
+  color: white;
+}
+
+.settings-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.settings-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.settings-table th,
+.settings-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.settings-table th {
+  background: #f8fafc;
+}
+
+.edit-btn {
+  margin-right: 8px;
+  border: none;
+  background: #22c55e;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  border: none;
+  background: #ef4444;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.table-header input {
+  padding: 8px;
+  width: 200px;
+}
+
+.add-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}

@@ -1,0 +1,122 @@
+.product-container{
+  padding:20px;
+}
+
+.product-topbar{
+  display:flex;
+  justify-content:flex-end;
+  gap:15px;
+  margin-bottom:20px;
+}
+
+.search-box{
+  padding:8px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+.add-btn{
+  background:#1976d2;
+  color:white;
+  border:none;
+  padding:8px 15px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.product-table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+.product-table th{
+  background:#1976d2;
+  color:white;
+  padding:10px;
+}
+
+.product-table td{
+  padding:10px;
+  border-bottom:1px solid #ddd;
+}
+
+.product-img{
+  width:40px;
+  height:40px;
+  border-radius:5px;
+}
+
+.edit-btn{
+  background:#ffc107;
+  border:none;
+  padding:5px 10px;
+  margin-right:5px;
+  border-radius:5px;
+}
+
+.delete-btn{
+  background:#e53935;
+  color:white;
+  border:none;
+  padding:5px 10px;
+  border-radius:5px;
+}
+
+.pagination{
+  margin-top:15px;
+  display:flex;
+  justify-content:center;
+  gap:10px;
+}
+
+.modal-actions{
+  margin-top:15px;
+  display:flex;
+  justify-content:flex-end;
+  gap:10px;
+}
+
+.save-btn{
+  background:#1976d2;
+  color:white;
+  border:none;
+  padding:8px 15px;
+}
+
+.cancel-btn{
+  background:#ccc;
+  border:none;
+  padding:8px 15px;
+}
+.table-header{
+background:#1976d2;
+color:white;
+font-weight:600;
+}
+
+.category-top{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.right{
+display:flex;
+gap:10px;
+}
+
+.search-box{
+padding:8px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.add-btn{
+background:#1976d2;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:6px;
+cursor:pointer;
+}

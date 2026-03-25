@@ -1,0 +1,47 @@
+.orders-card{
+background:white;
+border-radius:10px;
+padding:15px;
+box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+.orders-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:10px;
+}
+
+.details-btn{
+background:#3b82f6;
+color:white;
+border:none;
+padding:5px 10px;
+border-radius:20px;
+cursor:pointer;
+font-size:12px;
+}
+
+.chart-wrapper{
+display:flex;
+justify-content:center;
+}
+
+.orders-details{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+margin-top:10px;
+}
+
+.detail-card{
+padding:10px;
+border-radius:8px;
+background:#f4f6f8;
+font-size:12px;
+}
+
+.blue{border-left:4px solid #3b82f6;}
+.orange{border-left:4px solid #f59e0b;}
+.green{border-left:4px solid #10b981;}
+.red{border-left:4px solid #ef4444;}
